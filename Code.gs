@@ -11,7 +11,7 @@
  *           Google calendar (then Path B mirrors them back as Busy blocks)
  *
  * Every person installs their OWN copy in their OWN Google account.
- * Edit ONLY the CONFIG section below. See GUIDE.md for step-by-step setup.
+ * Edit ONLY the CONFIG section below. See README.md for step-by-step setup.
  *
  * Safety: the sync only ever creates/updates/deletes events that it created
  * itself (tagged with a hidden marker). It never touches your real events.
@@ -44,7 +44,7 @@ const CONFIG = {
   //   'titles' = the real event title
   //   'full'   = title + location + description
   // Labmates only see details if your calendar sharing allows it
-  // (see GUIDE.md, section 1).
+  // (see README.md, section 1).
   DISCLOSE: 'none',
 
   // Optional per-calendar override for Google sources (by name or ID), e.g.
