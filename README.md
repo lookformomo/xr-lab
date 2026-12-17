@@ -4,8 +4,6 @@
 
 **Methods:** a small Google Apps Script runs in *your own* Google account and copies your busy time onto your **primary** Google calendar as "Busy" blocks. **You choose** how much detail labmates see (section 3) and whether all-day events count as busy.
 
-![Overview: Apple calendar, other Google calendars and your primary events flow through your Apps Script into your Google primary calendar](images/overview.svg)
-
 Estimated Time: approx. 15 minutes.
 
 ---
